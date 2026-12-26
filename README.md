@@ -44,3 +44,9 @@ El sistema no debe saltar pasos ni alterar el orden:
 2. Pega tus datos laborales, académicos y de contacto.
 3. Responde a las preguntas pendientes y confirma el resumen de la Fase 1.
 4. Indica el número de paleta (1–9) y, si lo deseas, adjunta tu fotografía en la Fase 3.
+
+## Licencia
+
+Este proyecto es obra de [@jpsernadev](https://github.com) y se distribuye bajo la licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org).
+
+Eres libre de compartir, adaptar y utilizar este prompt con cualquier propósito (incluso comercial), siempre que otorgues el crédito correspondiente al autor original.
