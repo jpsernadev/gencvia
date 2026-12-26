@@ -1,0 +1,2 @@
+Promo/
+Datos_ejemplo/

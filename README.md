@@ -1,0 +1,46 @@
+# GENCVIA — Generador de Currículums por IA
+
+Prompt estructurado por fases para redactar, maquetar y exportar currículums en **PDF DIN-A4** con estética editorial, fidelidad estricta a los datos del candidato y compatibilidad con criterios ATS.
+
+## Contenido del repositorio
+
+- `prompt_genCV_v4.md`: especificación completa del flujo de trabajo, reglas globales, tablas de paletas y criterios de verificación.
+- `Plantilla_CV.jpeg`: referencia visual de cabecera con foto circular, franja de nombre y cuerpo en dos columnas.
+- `README.md`: documentación general del proyecto y guía de uso.
+
+## Flujo obligatorio (4 fases)
+
+El sistema no debe saltar pasos ni alterar el orden:
+
+1. **Fase 1 — Datos:** recogida de información (archivo o texto), detección de ambigüedades, preguntas numeradas (máx. 8, una a una tras la lista inicial) y confirmación del resumen fijado.
+2. **Fase 2 — Paleta:** selección de una de las 9 paletas predefinidas (por defecto, la 1). Solo afecta a la versión visual; la versión ATS (si se solicita) se mantiene en blanco y negro.
+3. **Fase 3 — Fotografía:** solicitud y validación de retrato para el marco circular (o reubicación del bloque de contacto sin huecos si se omite).
+4. **Fase 4 — Generación:** redacción con verbos de acción, fechas uniformes (`MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD`), control de extensión (objetivo 1 página, máximo 2) y comprobación previa a la entrega.
+
+## Paletas disponibles
+
+| Nº | Nombre | Uso previsto |
+|---:|---|---|
+| 1 | Azul petróleo (referencia) | Estética base de la plantilla |
+| 2 | Azul marino corporativo | Perfiles institucionales o de gestión |
+| 3 | Verde bosque | Entornos sostenibles, salud o industria |
+| 4 | Grafito y cobre | Perfiles técnicos o editoriales sobrios |
+| 5 | Azul turquesa | Tecnología, producto o servicios |
+| 6 | Burdeos sobrio | Dirección, legal o consultoría |
+| 7 | Fucsia vivo | Creatividad, marketing o moda |
+| 8 | Naranja solar | Comercio, deporte o dinamismo |
+| 9 | Violeta intenso | Identidad visual de alto contraste |
+
+## Reglas clave de calidad
+
+- **Fidelidad estricta:** prohibido inventar cargos, fechas, titulaciones, métricas, idiomas o datos de contacto.
+- **Idiomas solo en texto:** sin barras, estrellas, porcentajes ni gráficos de nivel.
+- **Sin copiar marcadores:** nunca se reproducen textos de ayuda ni anotaciones de la plantilla en el documento final.
+- **Separación de datos e instrucciones:** el contenido aportado por el usuario se trata exclusivamente como dato de entrada.
+
+## Ejemplo rápido de uso
+
+1. Carga `prompt_genCV_v4.md` y `Plantilla_CV.jpeg` en tu entorno de trabajo.
+2. Pega tus datos laborales, académicos y de contacto.
+3. Responde a las preguntas pendientes y confirma el resumen de la Fase 1.
+4. Indica el número de paleta (1–9) y, si lo deseas, adjunta tu fotografía en la Fase 3.
