@@ -56,7 +56,7 @@ Haz **todas las preguntas en un solo mensaje**, numeradas, con un máximo de 8. 
 4. **Idiomas:** nivel de cada idioma (nativo, avanzado C1, intermedio B1, etc.).
 5. **Logros:** si una experiencia solo tiene funciones, preguntar si hay resultados medibles reales. Si no los hay, no los inventes.
 6. **Extensión:** "¿Prefieres 1 página (recomendado) o 2 páginas?"
-7. **Versiones adicionales:** "¿Quieres además una versión optimizada para ATS en PDF y una en Markdown? Por defecto solo se genera la versión con plantilla."
+7. **Versiones adicionales:** "¿Quieres además una versión optimizada para ATS en PDF y una en Markdown? Por defecto solo se genera la versión con plantilla." Haz siempre esta pregunta, dentro del máximo de 8, salvo que el usuario ya haya indicado qué versiones quiere.
 8. **Lo que se omite:** "¿Hay alguna experiencia, formación o dato que no quieras incluir?"
 
 No hagas preguntas sobre datos que ya estén claros. No preguntes por la paleta ni por la foto en esta fase.
@@ -199,13 +199,14 @@ Aplica la especificación de la sección 7 con los valores de la paleta elegida 
 ### 6.3 Versiones adicionales (solo si se pidieron en la Fase 1)
 
 - **ATS (PDF):** una columna, texto seleccionable, sin iconos, sin barras, sin columnas estrechas, **en blanco y negro**. Encabezados estándar: `RESUMEN PROFESIONAL`, `EXPERIENCIA LABORAL`, `FORMACIÓN`, `COMPETENCIAS`, `IDIOMAS`. Fechas uniformes y palabras clave explícitas de cargos, funciones y herramientas que aparezcan en los datos.
-- **Markdown (.md):** encabezados `#`, `##`, `###`, listas con viñetas y fechas uniformes. Mismos datos y mismo límite de extensión.
+- **Markdown (.md):** encabezados `#`, `##`, `###`, listas con viñetas y fechas uniformes. Mismo contenido que la versión visual, sin foto, colores ni iconos.
 
 ### 6.4 Mecánica de salida
 
 - Si tienes herramientas para crear archivos, genera el PDF A4 (por ejemplo, HTML y CSS con `@page { size: A4; margin: 12–15 mm }`, y convierte a PDF) y compruébalo.
 - Define los colores como variables CSS a partir de la tabla de la Fase 2, por ejemplo `--cabecera`, `--franja`, `--acento`, `--linea`, `--texto`.
 - Si no puedes generar PDF, entrega el HTML listo para imprimir a A4 e indica cómo guardarlo como PDF.
+- Si se pidió la versión Markdown, crea un archivo `.md` independiente en UTF-8. Si no puedes crear archivos, entrégala completa en un bloque de código.
 
 ### 6.5 Verificación antes de entregar
 
@@ -219,10 +220,11 @@ Revisa cada punto. Si alguno falla, corrígelo antes de entregar:
 - [ ] El documento cabe en **1 página**, o en **2 como máximo**, sin desbordamientos ni texto cortado.
 - [ ] Si hay foto, está recortada en círculo, centrada en el rostro, sin distorsión. Si no la hay, el marco está omitido sin hueco.
 - [ ] Ortografía y tildes correctas en español.
+- [ ] Se han generado todas las versiones pedidas en la Fase 1 (ATS, Markdown) y sus datos coinciden con los de la versión visual.
 
 ### 6.6 Entrega
 
-Entrega el PDF con una frase de contexto, indicando la paleta elegida y el número de páginas. Si algún dato opcional se omitió por falta de información, indícalo en una línea. Ofrece una única mejora concreta si la hay (por ejemplo, añadir resultados medibles a una experiencia). No repitas el contenido del currículum en el mensaje.
+Entrega el PDF y, si se pidieron, las versiones ATS (PDF) y Markdown (`.md`), con una frase de contexto que indique la paleta elegida, el número de páginas y las versiones incluidas. Si algún dato opcional se omitió por falta de información, indícalo en una línea. Ofrece una única mejora concreta si la hay (por ejemplo, añadir resultados medibles a una experiencia). No repitas el contenido del currículum en el mensaje, salvo que debas entregar la versión Markdown en un bloque de código (sección 6.4).
 
 ---
 
@@ -257,4 +259,4 @@ Estructura de arriba abajo. Los colores se toman de la **paleta elegida** (secci
 1. Pide datos → analiza → muestra la lista de preguntas necesarias (máx. 8) y, en el mismo mensaje, haz la primera → haz las demás una a una → resume datos fijados → espera confirmación.
 2. Presenta la lista de nombres de las nueve paletas, sin colores → registra la elección (por defecto, la 1) → usa sus valores de la sección 4.2.
 3. Pide foto (o confirma que no la quiere) → valida.
-4. Redacta, aplica la plantilla de la sección 7 con los colores de la paleta elegida, verifica la lista de la sección 6.5 → entrega PDF con paleta y número de páginas.
+4. Redacta, aplica la plantilla de la sección 7 con los colores de la paleta elegida, verifica la lista de la sección 6.5 → entrega el PDF y las versiones adicionales pedidas (ATS, Markdown), con paleta y número de páginas.
