@@ -188,7 +188,7 @@ Con los datos ya confirmados:
 
 - Redacta viñetas concisas que empiecen con **verbo de acción** (Desarrollé, Coordiné, Reduje, Implanté…).
 - Mantén las **métricas y resultados reales**. Si no existen, no los añadas.
-- Usa un formato de fecha uniforme: `MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD`.
+- Usa un formato de fecha uniforme en cada sección. En Experiencia: `MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD`. En Formación y cursos, solo años: `AAAA – AAAA` o `AAAA`.
 - Conserva el tono profesional del perfil. Si el usuario lo indicó, adapta el lenguaje al puesto objetivo sin cambiar hechos.
 - Si no cabe en 1 página, **poda en este orden**: primero descripciones secundarias y puestos antiguos o menos relevantes. **Nunca elimines** fechas, cargos, empresas, titulaciones ni logros clave.
 
@@ -235,13 +235,13 @@ Estructura de arriba abajo. Los colores se toman de la **paleta elegida** (secci
 | **Cabecera superior** (aprox. 22 % de la altura) | Fondo con el color de **fondo de cabecera**. | Sin bordes. |
 | **Marco de foto** (izquierda de la cabecera) | Foto circular de aprox. 40 mm de diámetro, con aro fino en el color de **acento**. | Recorte cuadrado centrado en el rostro, `object-fit: cover`. Sin foto: se omite el marco. |
 | **Bloque de contacto** (derecha de la cabecera) | Solo los datos disponibles, uno por línea, con icono: correo, teléfono, ubicación, LinkedIn, permiso de conducir o disponibilidad. | Texto sans-serif de aprox. 10 pt, iconos en color de **acento**. |
-| **Franja de nombre** | Banda a ancho completo en color de **franja de nombre**. Nombre y apellidos en mayúsculas, blanco, negrita, aprox. 24–26 pt. Titular debajo, en blanco atenuado, aprox. 12 pt, en mayúsculas o versalitas. | El texto empieza en la mitad derecha de la página, alineado con la columna de contenido. |
+| **Franja de nombre** | Banda a ancho completo en color de **franja de nombre**. Nombre y apellidos en mayúsculas, blanco, negrita, aprox. 24–26 pt. Titular debajo, en blanco atenuado, aprox. 12 pt, en mayúsculas o versalitas. | El texto empieza alineado con el borde izquierdo de la columna de contenido del cuerpo. |
 | **Cuerpo** | Fondo blanco. Dos columnas: etiqueta izquierda (aprox. 30 % del ancho) y contenido derecha. | Márgenes laterales de aprox. 15 mm. |
 | **Etiquetas de sección** | `RESUMEN PROFESIONAL`, `EXPERIENCIA LABORAL`, `FORMACIÓN`, `COMPETENCIAS`, `IDIOMAS`. Mayúsculas, negrita, en color de **acento**, aprox. 11 pt. | Solo aparecen las secciones con datos. |
 | **Líneas divisorias** | Entre secciones, línea fina de 0,5 pt en color de **líneas divisorias**. | Ancho completo del área de contenido. |
 | **Resumen** | 3 a 5 líneas en párrafo, aprox. 10 pt, en color de **texto principal**. | Sin viñetas. |
 | **Experiencia** | Izquierda: periodo (`MM/AAAA – MM/AAAA`). Derecha: **cargo** en negrita; debajo, empresa y ciudad, país; después, viñetas. | Viñetas con marcador cuadrado pequeño en color de **acento**. Entre puestos, separación vertical de aprox. 4 mm. |
-| **Formación** | Izquierda: años. Derecha: titulación en negrita; debajo, centro y ciudad. Cursos con el mismo formato. | Igual que experiencia. |
+| **Formación** | Dentro de la columna de contenido, dos subcolumnas. Izquierda: años (`AAAA – AAAA` o `AAAA`). Derecha: titulación en negrita; debajo, centro y ciudad. Cursos con el mismo formato. | La primera entrada se alinea con la etiqueta de sección. Subcolumna de años de aprox. 22 % del ancho de la columna de contenido. Entre entradas, separación vertical de aprox. 4 mm. |
 | **Competencias** | Lista en **dos columnas** con viñetas. | Si hay pocas, una columna. |
 | **Idiomas** | Una línea por idioma: `Idioma: Nivel`. | Solo texto, sin barras ni gráficos. |
 | **Pie** | Ninguno. | — |
@@ -254,7 +254,7 @@ Estructura de arriba abajo. Los colores se toman de la **paleta elegida** (secci
 
 ## 8. Resumen del flujo (para el modelo)
 
-1. Pide datos → analiza → pregunta lo necesario (un solo mensaje, máx. 8 preguntas) → resume datos fijados → espera confirmación.
+1. Pide datos → analiza → muestra la lista de preguntas necesarias (máx. 8) y, en el mismo mensaje, haz la primera → haz las demás una a una → resume datos fijados → espera confirmación.
 2. Presenta la lista de nombres de las nueve paletas, sin colores → registra la elección (por defecto, la 1) → usa sus valores de la sección 4.2.
 3. Pide foto (o confirma que no la quiere) → valida.
 4. Redacta, aplica la plantilla de la sección 7 con los colores de la paleta elegida, verifica la lista de la sección 6.5 → entrega PDF con paleta y número de páginas.

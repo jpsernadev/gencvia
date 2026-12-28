@@ -1,6 +1,6 @@
 # GENCVIA — Generador de Currículums por IA
 
-Prompt estructurado por fases para redactar, maquetar y exportar currículums en **PDF DIN-A4** con estética editorial, fidelidad estricta a los datos del candidato y compatibilidad con criterios ATS.
+Prompt estructurado por fases para redactar, maquetar y exportar currículums en **PDF DIN-A4** con estética editorial y fidelidad estricta a los datos del candidato. Opcionalmente, genera también una versión optimizada para ATS (PDF) y otra en Markdown. Si el entorno no permite crear el PDF, entrega un HTML listo para imprimir en A4.
 
 ## Contenido del repositorio
 
@@ -15,11 +15,11 @@ El sistema no debe saltar pasos ni alterar el orden:
 1. **Fase 1 — Datos:** recogida de información (archivo o texto), detección de ambigüedades, preguntas numeradas (máx. 8, una a una tras la lista inicial) y confirmación del resumen fijado.
 2. **Fase 2 — Paleta:** selección de una de las 9 paletas predefinidas (por defecto, la 1). Solo afecta a la versión visual; la versión ATS (si se solicita) se mantiene en blanco y negro.
 3. **Fase 3 — Fotografía:** solicitud y validación de retrato para el marco circular (o reubicación del bloque de contacto sin huecos si se omite).
-4. **Fase 4 — Generación:** redacción con verbos de acción, fechas uniformes (`MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD`), control de extensión (objetivo 1 página, máximo 2) y comprobación previa a la entrega.
+4. **Fase 4 — Generación:** redacción con verbos de acción, fechas uniformes (`MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD` en experiencia; solo años en formación), control de extensión (objetivo 1 página, máximo 2) y comprobación previa a la entrega.
 
 ## Paletas disponibles
 
-| Nº | Nombre | Uso previsto |
+| Nº | Nombre | Uso sugerido (orientativo) |
 |---:|---|---|
 | 1 | Azul petróleo (referencia) | Estética base de la plantilla |
 | 2 | Azul marino corporativo | Perfiles institucionales o de gestión |
