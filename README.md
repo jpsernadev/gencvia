@@ -17,6 +17,19 @@ El sistema no debe saltar pasos ni alterar el orden:
 3. **Fase 3 — Fotografía:** solicitud y validación de retrato para el marco circular (o reubicación del bloque de contacto sin huecos si se omite).
 4. **Fase 4 — Generación:** redacción con verbos de acción, fechas uniformes (`MM/AAAA – MM/AAAA` o `MM/AAAA – ACTUALIDAD` en experiencia; solo años en formación), control de extensión (objetivo 1 página, máximo 2) y comprobación previa a la entrega.
 
+## Formatos de salida
+
+| Formato | Cuándo se genera | Para qué sirve |
+|---|---|---|
+| **Visual (PDF)** | Siempre | Para que lo lea una persona: enviarlo por correo, imprimirlo o llevarlo a una entrevista. |
+| **ATS (PDF)** | Si se pide en la Fase 1 | Para portales de empleo y procesos de selección que filtran candidaturas con un programa. |
+| **Markdown (`.md`)** | Si se pide en la Fase 1 | Para trabajar el currículum con una IA. |
+
+- **ATS:** un ATS (*Applicant Tracking System*) es el programa con el que muchas empresas reciben, clasifican y filtran currículums. Las columnas, los iconos y otros elementos gráficos pueden hacer que lea mal los datos. Por eso esta versión usa una sola columna, texto seleccionable, encabezados estándar y blanco y negro.
+- **Markdown:** es el formato que mejor entiende una IA, porque es texto plano con una estructura explícita de encabezados y listas, sin elementos de diseño. Sirve, por ejemplo, para pedirle a una IA que adapte el currículum a una oferta, redacte una carta de presentación, lo traduzca o prepare una entrevista.
+
+Las tres versiones parten de los mismos datos confirmados en la Fase 1.
+
 ## Paletas disponibles
 
 | Nº | Nombre | Uso sugerido (orientativo) |
