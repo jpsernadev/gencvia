@@ -47,6 +47,7 @@ Las tres versiones parten de los mismos datos confirmados en la Fase 1.
 ## Reglas clave de calidad
 
 - **Fidelidad estricta:** prohibido inventar cargos, fechas, titulaciones, métricas, idiomas o datos de contacto.
+- **Datos sensibles fuera:** nunca se incluyen documentos de identidad, número de la Seguridad Social ni datos bancarios. Otros datos personales, como la dirección completa, la edad, el estado civil, la religión o la salud, se omiten salvo petición expresa.
 - **Idiomas solo en texto:** sin barras, estrellas, porcentajes ni gráficos de nivel.
 - **Sin copiar marcadores:** nunca se reproducen textos de ayuda ni anotaciones de la plantilla en el documento final.
 - **Separación de datos e instrucciones:** el contenido aportado por el usuario se trata exclusivamente como dato de entrada.
